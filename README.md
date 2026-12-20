@@ -87,3 +87,11 @@ The results are for one stylized market and one calibration (linear demand, stat
 ## Citation
 
 If you use this code, please cite the paper (details to be added after publication).
+
+## Post-hoc analyses (release v1.1)
+
+These were added after the main analysis and are exploratory. They are not part of the pre-specified hypotheses H1-H5.
+
+- `scripts/nash_benchmark.py`: static Cournot-Nash benchmark for the four effects (Table 2 in the paper).
+- `scripts/compare_replication.py`: compares two raw result files. `results/replication_raw.csv` repeats the main run with new seeds (seed offset 9000000); `results/replication_compare.txt` is the comparison with `results/main_raw.csv`.
+- `scripts/run_robustness.py` and `scripts/summarize_robustness.py`: independent assignment, subsidy 2.5 and 10, learning rate 0.03. Raw results are in `results/robust_*_raw.csv` and the summaries in `results/robustness_summary_*.txt`.

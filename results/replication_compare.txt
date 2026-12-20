@@ -1,0 +1,140 @@
+                      cell        estimator quantity  n_A  rel_bias_A  n_B  rel_bias_B   diff
+ N4_fixed_k0.0_slow_policy          cforest    tau_D   50       0.209   50       0.207 -0.002
+ N4_fixed_k0.0_slow_policy cforest_exposure    tau_D   50       0.209   50       0.207 -0.002
+ N4_fixed_k0.0_slow_policy              did    tau_D   50       0.217   50       0.218  0.000
+ N4_fixed_k0.0_slow_policy              dml    tau_D   50       0.208   50       0.207 -0.001
+ N4_fixed_k0.0_slow_policy     dml_exposure    tau_D   50       0.208   50       0.207 -0.001
+ N4_fixed_k0.0_slow_policy            naive    tau_D   50       0.204   50       0.212  0.008
+ N4_fixed_k0.0_slow_policy     ols_exposure    tau_D   50       0.813   50       0.834  0.022
+ N4_fixed_k0.0_slow_policy           within    tau_D   50       0.211   50       0.212  0.001
+ N4_fixed_k1.5_slow_policy          cforest    tau_D   50       0.225   50       0.226  0.002
+ N4_fixed_k1.5_slow_policy cforest_exposure    tau_D   50       0.225   50       0.226  0.002
+ N4_fixed_k1.5_slow_policy              did    tau_D   50       0.021   50       0.015 -0.005
+ N4_fixed_k1.5_slow_policy              dml    tau_D   50       0.225   50       0.227  0.002
+ N4_fixed_k1.5_slow_policy     dml_exposure    tau_D   50       0.225   50       0.227  0.002
+ N4_fixed_k1.5_slow_policy            naive    tau_D   50       0.848   50       0.841 -0.007
+ N4_fixed_k1.5_slow_policy     ols_exposure    tau_D   50       0.867   50       0.852 -0.015
+ N4_fixed_k1.5_slow_policy           within    tau_D   50       0.209   50       0.212  0.003
+N4_varies_k0.0_slow_policy          cforest    tau_D   50       0.061   50       0.067  0.006
+N4_varies_k0.0_slow_policy cforest_exposure      GTE   50      -0.001   50      -0.039 -0.037
+N4_varies_k0.0_slow_policy cforest_exposure  gamma_G   50      -2.738   50      -2.743 -0.005
+N4_varies_k0.0_slow_policy cforest_exposure    tau_D   50      -0.001   50       0.003  0.004
+N4_varies_k0.0_slow_policy              did    tau_D   50       0.212   50       0.225  0.012
+N4_varies_k0.0_slow_policy              dml    tau_D   50       0.061   50       0.066  0.005
+N4_varies_k0.0_slow_policy     dml_exposure      GTE   50      -0.005   50      -0.043 -0.038
+N4_varies_k0.0_slow_policy     dml_exposure  gamma_G   50      -2.742   50      -2.745 -0.003
+N4_varies_k0.0_slow_policy     dml_exposure    tau_D   50      -0.001   50       0.003  0.004
+N4_varies_k0.0_slow_policy            naive    tau_D   50       0.071   50       0.072  0.001
+N4_varies_k0.0_slow_policy     ols_exposure      GTE   50      -0.028   50      -0.091 -0.063
+N4_varies_k0.0_slow_policy     ols_exposure  gamma_G   50      -2.767   50      -2.787 -0.020
+N4_varies_k0.0_slow_policy     ols_exposure    tau_D   50      -0.000   50       0.000  0.000
+N4_varies_k0.0_slow_policy           within    tau_D   50       0.215   50       0.221  0.006
+N4_varies_k1.5_slow_policy          cforest    tau_D   50      -0.036   50      -0.029  0.007
+N4_varies_k1.5_slow_policy cforest_exposure      GTE   50      -0.027   50      -0.066 -0.039
+N4_varies_k1.5_slow_policy cforest_exposure  gamma_G   50      -2.775   50      -2.757  0.018
+N4_varies_k1.5_slow_policy cforest_exposure    tau_D   50      -0.003   50       0.003  0.005
+N4_varies_k1.5_slow_policy              did    tau_D   50      -0.003   50      -0.001  0.002
+N4_varies_k1.5_slow_policy              dml    tau_D   50      -0.038   50      -0.031  0.007
+N4_varies_k1.5_slow_policy     dml_exposure      GTE   50      -0.038   50      -0.077 -0.039
+N4_varies_k1.5_slow_policy     dml_exposure  gamma_G   50      -2.784   50      -2.766  0.018
+N4_varies_k1.5_slow_policy     dml_exposure    tau_D   50      -0.003   50       0.002  0.006
+N4_varies_k1.5_slow_policy            naive    tau_D   50       0.600   50       0.613  0.013
+N4_varies_k1.5_slow_policy     ols_exposure      GTE   50      -0.061   50      -0.100 -0.039
+N4_varies_k1.5_slow_policy     ols_exposure  gamma_G   50      -2.950   50      -2.940  0.010
+N4_varies_k1.5_slow_policy     ols_exposure    tau_D   50       0.049   50       0.059  0.010
+N4_varies_k1.5_slow_policy           within    tau_D   50       0.203   50       0.215  0.012
+ N6_fixed_k0.0_slow_policy          cforest    tau_D   50       0.158   50       0.141 -0.018
+ N6_fixed_k0.0_slow_policy cforest_exposure    tau_D   50       0.158   50       0.141 -0.018
+ N6_fixed_k0.0_slow_policy              did    tau_D   50       0.152   50       0.151 -0.002
+ N6_fixed_k0.0_slow_policy              dml    tau_D   50       0.158   50       0.141 -0.018
+ N6_fixed_k0.0_slow_policy     dml_exposure    tau_D   50       0.158   50       0.141 -0.018
+ N6_fixed_k0.0_slow_policy            naive    tau_D   50       0.160   50       0.149 -0.012
+ N6_fixed_k0.0_slow_policy     ols_exposure    tau_D   50       0.543   50       0.527 -0.017
+ N6_fixed_k0.0_slow_policy           within    tau_D   50       0.159   50       0.147 -0.012
+ N6_fixed_k1.5_slow_policy          cforest    tau_D   50       0.182   50       0.191  0.009
+ N6_fixed_k1.5_slow_policy cforest_exposure    tau_D   50       0.182   50       0.191  0.009
+ N6_fixed_k1.5_slow_policy              did    tau_D   50       0.043   50       0.050  0.007
+ N6_fixed_k1.5_slow_policy              dml    tau_D   50       0.180   50       0.188  0.008
+ N6_fixed_k1.5_slow_policy     dml_exposure    tau_D   50       0.180   50       0.188  0.008
+ N6_fixed_k1.5_slow_policy            naive    tau_D   50       0.768   50       0.779  0.011
+ N6_fixed_k1.5_slow_policy     ols_exposure    tau_D   50       0.625   50       0.628  0.003
+ N6_fixed_k1.5_slow_policy           within    tau_D   50       0.173   50       0.180  0.007
+N6_varies_k0.0_slow_policy          cforest    tau_D   50       0.084   50       0.078 -0.006
+N6_varies_k0.0_slow_policy cforest_exposure      GTE   50      -0.029   50       0.036  0.065
+N6_varies_k0.0_slow_policy cforest_exposure  gamma_G   50      -3.707   50      -3.629  0.077
+N6_varies_k0.0_slow_policy cforest_exposure    tau_D   50       0.006   50       0.003 -0.003
+N6_varies_k0.0_slow_policy              did    tau_D   50       0.158   50       0.141 -0.017
+N6_varies_k0.0_slow_policy              dml    tau_D   50       0.084   50       0.078 -0.006
+N6_varies_k0.0_slow_policy     dml_exposure      GTE   50      -0.022   50       0.038  0.060
+N6_varies_k0.0_slow_policy     dml_exposure  gamma_G   50      -3.702   50      -3.628  0.074
+N6_varies_k0.0_slow_policy     dml_exposure    tau_D   50       0.007   50       0.003 -0.004
+N6_varies_k0.0_slow_policy            naive    tau_D   50       0.093   50       0.082 -0.011
+N6_varies_k0.0_slow_policy     ols_exposure      GTE   50      -0.161   50      -0.149  0.011
+N6_varies_k0.0_slow_policy     ols_exposure  gamma_G   50      -3.824   50      -3.787  0.037
+N6_varies_k0.0_slow_policy     ols_exposure    tau_D   50       0.002   50      -0.005 -0.007
+N6_varies_k0.0_slow_policy           within    tau_D   50       0.156   50       0.149 -0.008
+N6_varies_k1.5_slow_policy          cforest    tau_D   50       0.011   50       0.008 -0.003
+N6_varies_k1.5_slow_policy cforest_exposure      GTE   50      -0.162   50      -0.231 -0.069
+N6_varies_k1.5_slow_policy cforest_exposure  gamma_G   50      -3.865   50      -3.913 -0.048
+N6_varies_k1.5_slow_policy cforest_exposure    tau_D   50       0.008   50       0.008 -0.001
+N6_varies_k1.5_slow_policy              did    tau_D   50       0.031   50       0.024 -0.006
+N6_varies_k1.5_slow_policy              dml    tau_D   50       0.010   50       0.007 -0.004
+N6_varies_k1.5_slow_policy     dml_exposure      GTE   50      -0.164   50      -0.239 -0.075
+N6_varies_k1.5_slow_policy     dml_exposure  gamma_G   50      -3.868   50      -3.916 -0.047
+N6_varies_k1.5_slow_policy     dml_exposure    tau_D   50       0.008   50       0.006 -0.003
+N6_varies_k1.5_slow_policy            naive    tau_D   50       0.647   50       0.625 -0.022
+N6_varies_k1.5_slow_policy     ols_exposure      GTE   50      -0.215   50      -0.262 -0.047
+N6_varies_k1.5_slow_policy     ols_exposure  gamma_G   50      -4.156   50      -4.164 -0.008
+N6_varies_k1.5_slow_policy     ols_exposure    tau_D   50       0.073   50       0.067 -0.006
+N6_varies_k1.5_slow_policy           within    tau_D   50       0.160   50       0.159 -0.001
+ N8_fixed_k0.0_slow_policy          cforest    tau_D   50       0.122   50       0.118 -0.004
+ N8_fixed_k0.0_slow_policy cforest_exposure    tau_D   50       0.122   50       0.118 -0.004
+ N8_fixed_k0.0_slow_policy              did    tau_D   50       0.123   50       0.121 -0.002
+ N8_fixed_k0.0_slow_policy              dml    tau_D   50       0.122   50       0.118 -0.004
+ N8_fixed_k0.0_slow_policy     dml_exposure    tau_D   50       0.122   50       0.118 -0.004
+ N8_fixed_k0.0_slow_policy            naive    tau_D   50       0.128   50       0.118 -0.010
+ N8_fixed_k0.0_slow_policy     ols_exposure    tau_D   50       0.402   50       0.400 -0.002
+ N8_fixed_k0.0_slow_policy           within    tau_D   50       0.124   50       0.121 -0.003
+ N8_fixed_k1.5_slow_policy          cforest    tau_D   50       0.154   50       0.146 -0.008
+ N8_fixed_k1.5_slow_policy cforest_exposure    tau_D   50       0.154   50       0.146 -0.008
+ N8_fixed_k1.5_slow_policy              did    tau_D   50       0.026   50       0.022 -0.004
+ N8_fixed_k1.5_slow_policy              dml    tau_D   50       0.152   50       0.145 -0.007
+ N8_fixed_k1.5_slow_policy     dml_exposure    tau_D   50       0.152   50       0.145 -0.007
+ N8_fixed_k1.5_slow_policy            naive    tau_D   50       0.701   50       0.685 -0.016
+ N8_fixed_k1.5_slow_policy     ols_exposure    tau_D   50       0.493   50       0.480 -0.014
+ N8_fixed_k1.5_slow_policy           within    tau_D   50       0.153   50       0.148 -0.005
+N8_varies_k0.0_slow_policy          cforest    tau_D   50      -0.046   50      -0.059 -0.013
+N8_varies_k0.0_slow_policy cforest_exposure      GTE   50       0.074   50       0.096  0.022
+N8_varies_k0.0_slow_policy cforest_exposure  gamma_G   50      -4.521   50      -4.554 -0.033
+N8_varies_k0.0_slow_policy cforest_exposure    tau_D   50       0.002   50      -0.012 -0.014
+N8_varies_k0.0_slow_policy              did    tau_D   50       0.119   50       0.104 -0.015
+N8_varies_k0.0_slow_policy              dml    tau_D   50      -0.046   50      -0.060 -0.013
+N8_varies_k0.0_slow_policy     dml_exposure      GTE   50       0.092   50       0.114  0.022
+N8_varies_k0.0_slow_policy     dml_exposure  gamma_G   50      -4.503   50      -4.536 -0.034
+N8_varies_k0.0_slow_policy     dml_exposure    tau_D   50       0.002   50      -0.012 -0.014
+N8_varies_k0.0_slow_policy            naive    tau_D   50      -0.034   50      -0.051 -0.017
+N8_varies_k0.0_slow_policy     ols_exposure      GTE   50      -0.145   50      -0.087  0.058
+N8_varies_k0.0_slow_policy     ols_exposure  gamma_G   50      -4.742   50      -4.745 -0.004
+N8_varies_k0.0_slow_policy     ols_exposure    tau_D   50       0.003   50      -0.010 -0.013
+N8_varies_k0.0_slow_policy           within    tau_D   50       0.119   50       0.104 -0.015
+N8_varies_k1.5_slow_policy          cforest    tau_D   50      -0.171   50      -0.180 -0.009
+N8_varies_k1.5_slow_policy cforest_exposure      GTE   50      -0.250   50      -0.261 -0.010
+N8_varies_k1.5_slow_policy cforest_exposure  gamma_G   50      -4.932   50      -4.832  0.100
+N8_varies_k1.5_slow_policy cforest_exposure    tau_D   50      -0.007   50      -0.018 -0.011
+N8_varies_k1.5_slow_policy              did    tau_D   50      -0.006   50      -0.005  0.002
+N8_varies_k1.5_slow_policy              dml    tau_D   50      -0.175   50      -0.182 -0.006
+N8_varies_k1.5_slow_policy     dml_exposure      GTE   50      -0.238   50      -0.243 -0.005
+N8_varies_k1.5_slow_policy     dml_exposure  gamma_G   50      -4.911   50      -4.816  0.095
+N8_varies_k1.5_slow_policy     dml_exposure    tau_D   50      -0.008   50      -0.017 -0.009
+N8_varies_k1.5_slow_policy            naive    tau_D   50       0.421   50       0.425  0.004
+N8_varies_k1.5_slow_policy     ols_exposure      GTE   50      -0.358   50      -0.381 -0.023
+N8_varies_k1.5_slow_policy     ols_exposure  gamma_G   50      -5.366   50      -5.299  0.067
+N8_varies_k1.5_slow_policy     ols_exposure    tau_D   50       0.063   50       0.057 -0.006
+N8_varies_k1.5_slow_policy           within    tau_D   50       0.125   50       0.119 -0.006
+
+pairs compared: 132
+mean |difference| in relative bias: 0.016
+max  |difference| in relative bias: 0.100
+pairs with |difference| > 0.10: 0
+pairs with the same sign of bias: 121 of 132
+pairs with the same side of the 0.10 band: 130 of 132

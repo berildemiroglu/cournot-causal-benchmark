@@ -1,0 +1,70 @@
+
+=== robustness run: results/robust_s25_raw.csv ===
+
+N=4  reps=20  converged=0.76  DE=61.5 TE=49.2 SP=-25.5 GTE=20.6  gap (TE-SP-DE)/DE = 21.5%
+  estimator            bias vs DE %   bias vs TE-SP %   bias GTE %
+  naive                  23.8 (3.3)         1.1 (1.4)            -
+  within                 21.8 (2.7)        -0.4 (0.7)            -
+  did                    23.4 (3.1)         0.9 (1.3)            -
+  dml                    22.0 (2.7)        -0.3 (0.7)            -
+  cforest                21.9 (2.8)        -0.3 (0.7)            -
+  ols_exposure          155.5 (5.7)       109.1 (2.1)            -
+  dml_exposure           22.0 (2.7)        -0.3 (0.7)            -
+  cforest_exposure       21.9 (2.8)        -0.3 (0.7)            -
+
+N=6  reps=20  converged=0.76  DE=52.6 TE=36.0 SP=-22.2 GTE=13.6  gap (TE-SP-DE)/DE = 10.7%
+  estimator            bias vs DE %   bias vs TE-SP %   bias GTE %
+  naive                  10.6 (2.2)        -0.5 (1.2)            -
+  within                 11.2 (2.2)        -0.0 (0.8)            -
+  did                    11.0 (2.7)        -0.4 (1.0)            -
+  dml                    11.5 (2.2)         0.2 (0.8)            -
+  cforest                11.5 (2.2)         0.2 (0.8)            -
+  ols_exposure           87.7 (3.8)        68.7 (1.6)            -
+  dml_exposure           11.5 (2.2)         0.2 (0.8)            -
+  cforest_exposure       11.5 (2.2)         0.2 (0.8)            -
+
+N=8  reps=20  converged=0.69  DE=43.1 TE=29.8 SP=-18.8 GTE=9.3  gap (TE-SP-DE)/DE = 12.8%
+  estimator            bias vs DE %   bias vs TE-SP %   bias GTE %
+  naive                  15.1 (2.1)         1.7 (1.6)            -
+  within                 14.2 (2.5)         0.6 (0.8)            -
+  did                    14.1 (2.5)         0.5 (1.1)            -
+  dml                    13.3 (2.5)        -0.2 (0.8)            -
+  cforest                13.3 (2.5)        -0.3 (0.8)            -
+  ols_exposure           73.4 (3.5)        52.9 (1.7)            -
+  dml_exposure           13.3 (2.5)        -0.2 (0.8)            -
+  cforest_exposure       13.3 (2.5)        -0.3 (0.8)            -
+
+=== main run, same cells (fixed share, kappa 0, slow, policy): results/main_raw.csv ===
+
+N=4  reps=50  converged=0.76  DE=124.6 TE=101.5 SP=-50.0 GTE=45.6  gap (TE-SP-DE)/DE = 21.5%
+  estimator            bias vs DE %   bias vs TE-SP %   bias GTE %
+  naive                  20.6 (0.8)        -0.9 (0.4)            -
+  within                 21.2 (0.7)        -0.3 (0.3)            -
+  did                    21.9 (0.7)         0.2 (0.5)            -
+  dml                    21.0 (0.7)        -0.5 (0.4)            -
+  cforest                21.0 (0.7)        -0.5 (0.4)            -
+  ols_exposure           81.4 (1.0)        49.2 (0.6)            -
+  dml_exposure           21.0 (0.7)        -0.5 (0.4)            -
+  cforest_exposure       21.0 (0.7)        -0.5 (0.4)            -
+
+N=6  reps=50  converged=0.75  DE=103.4 TE=75.4 SP=-44.0 GTE=28.6  gap (TE-SP-DE)/DE = 15.5%
+  estimator            bias vs DE %   bias vs TE-SP %   bias GTE %
+  naive                  16.2 (0.7)         0.4 (0.3)            -
+  within                 16.1 (0.7)         0.3 (0.3)            -
+  did                    15.4 (0.8)        -0.2 (0.4)            -
+  dml                    16.0 (0.7)         0.3 (0.3)            -
+  cforest                16.0 (0.7)         0.3 (0.3)            -
+  ols_exposure           54.6 (0.9)        33.6 (0.5)            -
+  dml_exposure           16.0 (0.7)         0.3 (0.3)            -
+  cforest_exposure       16.0 (0.7)         0.3 (0.3)            -
+
+N=8  reps=50  converged=0.67  DE=88.4 TE=59.8 SP=-39.7 GTE=19.2  gap (TE-SP-DE)/DE = 12.6%
+  estimator            bias vs DE %   bias vs TE-SP %   bias GTE %
+  naive                  13.0 (0.7)         0.2 (0.4)            -
+  within                 12.6 (0.7)        -0.1 (0.3)            -
+  did                    12.5 (0.8)        -0.2 (0.4)            -
+  dml                    12.4 (0.7)        -0.4 (0.3)            -
+  cforest                12.4 (0.7)        -0.3 (0.3)            -
+  ols_exposure           40.5 (0.9)        24.6 (0.3)            -
+  dml_exposure           12.4 (0.7)        -0.4 (0.3)            -
+  cforest_exposure       12.4 (0.7)        -0.3 (0.3)            -
